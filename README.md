@@ -87,8 +87,11 @@ A machine that can **see, hear, smell, taste, feel, think — and live.**
 
 <div align="center">
 
-<!-- The snake appears after running the "Generate Snake" workflow — see PUSH-GUIDE.md -->
-<img src="https://raw.githubusercontent.com/Srijanforthenewera/Srijanforthenewera/output/github-snake.svg" alt="Snake eating my contributions"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Srijanforthenewera/Srijanforthenewera/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Srijanforthenewera/Srijanforthenewera/output/github-snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/Srijanforthenewera/Srijanforthenewera/output/github-snake.svg" alt="Snake eating my contributions" />
+</picture>
 
 </div>
 
