@@ -2,7 +2,7 @@
 
 <img src="assets/wave.svg" width="100%" alt="Animated forest banner"/>
 
-# 🌿 Srijan
+#  Srijan
 
 ### Robotics & Electronics Builder
 
